@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "module": "CommonJS",        // Jest works best with CommonJS
+    "moduleResolution": "node",
+    "verbatimModuleSyntax": false,
+    "noEmit": false
+  }
+}
